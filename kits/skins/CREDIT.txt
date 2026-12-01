@@ -1,0 +1,5 @@
+Send this file with every kit.
+
+Weapon model from a pack by Erdem Dagdelen, licensed CC BY (Creative Commons Attribution). Modified for KRAWALL.
+That covers every kit except these, which are original models made for KRAWALL:
+beam_load, blister, bubbler, bumper, cyst, flamberge, gamma, gamma_mk2, godsword, hand_cannon, honker, katana, phoenix, propeller, proximity_puck, repulsar, sentry_slab, serac, spore_pod, squeaky_pig, starhammer, stun_disc, torch, trip_puck, zapper
