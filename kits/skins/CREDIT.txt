@@ -2,6 +2,6 @@ Send this file with every kit.
 
 Weapon model from a pack by Erdem Dagdelen, licensed CC BY (Creative Commons Attribution). Modified for KRAWALL.
 That covers every kit except these. Original models made for KRAWALL:
-propeller, squeaky_pig
+propeller, repulsar (by Vrybric), squeaky_pig
 CC0 (public domain) models, modified for KRAWALL, no credit needed:
 bubbler, flamberge, godsword, katana, phoenix, proximity_puck, sentry_slab, serac, spore_pod, starhammer, stun_disc, torch, trip_puck, zapper
